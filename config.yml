@@ -1,0 +1,65 @@
+dataset:
+  metadata_id: 1cab28e5-6eec-4c9d-b3b7-4400a69a674e
+  area_code: '0000'
+  area_type: landsdekkende
+  epsg: '25833'
+  format: FGDB
+  files:
+    - glob: '*kommunedelplan_*.gdb'
+      db_name: kommunedelplaner
+    - glob: '*kommuneplan_*.gdb'
+      db_name: kommuneplaner
+
+indexing:
+  - dbs:
+      - kommunedelplaner
+    schemas:
+      - kommunedelplaner
+    tables:
+      - kpangitthensynsone
+      - kparealbrukomrade
+      - kparealformalomrade
+      - kpbandleggingsone
+      - kpbestemmelseomrade
+      - kpdetaljeringsone
+      - kpfaresone
+      - kpgjennomforingsone
+      - kpinfrastruktursone      
+      - kpjuridisklinje
+      - kpomrade
+      - kppaskrift
+      - kpregulerthoyde
+      - kprestriksjonomrade
+      - kpretningslinjeomrade
+      - kpsamferdsellinje
+      - kpsamferdselpunkt
+      - kpsikringsone
+      - kpstoysone
+    indexes:
+      - [planidentifikasjon, omradeid]
+  - dbs:
+      - kommuneplaner
+    schemas:
+      - kommuneplaner
+    tables:
+      - kpangitthensynsone
+      - kparealbrukomrade
+      - kparealformalomrade
+      - kpbandleggingsone
+      - kpbestemmelseomrade
+      - kpdetaljeringsone
+      - kpfaresone
+      - kpgjennomforingsone
+      - kpinfrastruktursone      
+      - kpjuridisklinje
+      - kpomrade
+      - kppaskrift
+      - kpregulerthoyde
+      - kprestriksjonomrade
+      - kpretningslinjeomrade
+      - kpsamferdsellinje
+      - kpsamferdselpunkt
+      - kpsikringsone
+      - kpstoysone
+    indexes:
+      - [planidentifikasjon, omradeid]
